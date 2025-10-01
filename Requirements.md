@@ -4,7 +4,7 @@ The primary goal of InSARLite is to reduce technical barriers for non-expert use
 # System Requirements
 The goal is to make InSARLite cross-platform compatible. Testing and adjusting the source code to be compatible with multiple OS, is a time taking process. The code is currently tested on two listed versions of ubuntu. However, the compatibility list will keep updating over time. 
 The installation requirements for GMTSAR also apply to InSARLite (https://github.com/gmtsar/gmtsar?utm_source=chatgpt.com). Beyond this minimum configuration, we tested InSARLite on two different systems:  
-## High-End 
+## High-End
 Operating System: Ubuntu 20.04.4 LTS
 Processor: 
 * Dual-socket Intel® Xeon® Gold 6248R CPUs @ 3.00 GHz
@@ -19,8 +19,13 @@ Processor:
 * 12th Gen Intel® Core™ i7-12700H
 * 14 physical cores, 20 logical threads
 * Maximum clock speed: 2.3 GHz
+
 Memory: 32 GiB DDR5 RAM (2 × 16 GiB modules @ 4800 MHz)
+
 Storage: 2.0 TiB + 1.0 TiB NVMe SSDs
+
 GPU: Integrated Nvidia T600 & Intel®  IRIS®  Xe Graphics
+
 Program language: Python 3.8+
+
 Software required: GMTSAR
