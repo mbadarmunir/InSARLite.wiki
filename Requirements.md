@@ -26,6 +26,9 @@ Storage: 2.0 TiB + 1.0 TiB NVMe SSDs
 
 GPU: Integrated Nvidia T600 & Intel®  IRIS®  Xe Graphics
 
-Program language: Python 3.8+
+### Program language: 
+Python 3.8+
+Dependencies:
 
-Software required: GMTSAR
+### Software required: 
+GMTSAR
