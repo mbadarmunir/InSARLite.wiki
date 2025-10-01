@@ -1,4 +1,0 @@
-* Home
-* Requirements
-* Installation
-* Launch
